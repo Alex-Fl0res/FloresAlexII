@@ -1,0 +1,32 @@
+╭─💀─ SHOW ❱❱ No sape mi errores 
+╰──── LOG  ❱❱ 2026-01-12 12:06:36 | undefined.main() | / by zero
+╭─💀─ SHOW ❱❱ Error al dividir por cero 
+╰──── LOG  ❱❱ 2026-01-13 00:04:02 | undefined.main(...) | / by zero
+╭─💀─ SHOW ❱❱ Error al dividir por cero 
+╰──── LOG  ❱❱ 2026-01-13 00:06:04 | undefined.main(...) | / by zero
+╭─💀─ SHOW ❱❱ Error al dividir por cero 
+╰──── LOG  ❱❱ 2026-01-13 00:07:52 | undefined.main(...) | / by zero
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-13 18:34:42 | AntCiberDronDAO.create | [SQLITE_CONSTRAINT_UNIQUE] A UNIQUE constraint failed (UNIQUE constraint failed: AntCiberDron.Serie)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-13 18:34:58 | AntCiberDronDAO.create | [SQLITE_CONSTRAINT_UNIQUE] A UNIQUE constraint failed (UNIQUE constraint failed: AntCiberDron.Serie)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-13 18:36:43 | AntCiberDronDAO.update | [SQLITE_CONSTRAINT_UNIQUE] A UNIQUE constraint failed (UNIQUE constraint failed: AntCiberDron.Serie)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-13 18:36:58 | AntCiberDronDAO.update | [SQLITE_CONSTRAINT_UNIQUE] A UNIQUE constraint failed (UNIQUE constraint failed: AntCiberDron.Serie)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-14 20:22:16 | AlimentoExistenteDAO.create | [SQLITE_ERROR] SQL error or missing database (no such table: AlimentoExistente)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-14 20:22:16 | AlimentoExistenteDAO.create | [SQLITE_ERROR] SQL error or missing database (no such table: AlimentoExistente)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-14 20:22:16 | AlimentoExistenteDAO.create | [SQLITE_ERROR] SQL error or missing database (no such table: AlimentoExistente)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-14 20:22:17 | AlimentoExistenteDAO.create | [SQLITE_ERROR] SQL error or missing database (no such table: AlimentoExistente)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-14 20:22:17 | AlimentoExistenteDAO.create | [SQLITE_ERROR] SQL error or missing database (no such table: AlimentoExistente)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-14 20:22:17 | AlimentoExistenteDAO.readAll | [SQLITE_ERROR] SQL error or missing database (no such table: AlimentoExistente)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-14 20:38:54 | HormigaDAO.create | [SQLITE_CONSTRAINT_UNIQUE] A UNIQUE constraint failed (UNIQUE constraint failed: Hormiga.Nombre)
+???? SHOW ?? Ups! Error inesperado. Por favor, contacte al administrador del sistema. 
+????? LOG  ?? 2026-01-14 21:01:32 | AlimentoExistenteDAO.create | [SQLITE_ERROR] SQL error or missing database (table AlimentoExistente has no column named Genoma)
